@@ -40,9 +40,9 @@ SSE_ridge = sum((ytest - y_hat_ridge).^2)
 y_hat_test = Atest*w;
 SSE_ls = sum((ytest - y_hat_test).^2)
 
-%f
+%f)
 % Written Answer: The least squeares (ordinary) model does better on the
 % test data because it has a lower SSE. Ridge regression would do better if
 % there was more noise and/or unrelated variables since this would ensure
-% the bias is lower, however the weights of wr and w are relatively similar
-% and the data set is not very small.
+% the bias is higher for the related variable, however the weights 
+% of wr and w are relatively similar and the data set is not very small.

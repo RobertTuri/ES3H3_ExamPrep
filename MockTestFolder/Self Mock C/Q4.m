@@ -56,6 +56,7 @@ fprintf('inputs %d x %d, targets %d x %d\n', size(X'), size(nnlabels'));
 
 
 % patternnet(hidden) = network with 'hidden' neurons ("Layer size" in nprtool).
+hidden = 5;
 net = patternnet(hidden);
 net.divideParam.trainRatio = 0.70;
 net.divideParam.valRatio = 0.15;

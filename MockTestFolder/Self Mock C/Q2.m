@@ -1,6 +1,6 @@
 % Friday Wk10 Test - 5511028
 xplot = -3:0.01:3;
-yplot = 0.25.*xplot.^4 - 2.*xplot.^2 + xplot
+yplot = 0.25.*xplot.^4 - 2.*xplot.^2 + xplot;
 figure; plot(xplot,yplot); title("y = 0.25.*x.^4 - 2.*x.^2 + x"); hold on;
 
 % Run 1
@@ -14,7 +14,7 @@ for k = 1:1000
 end
 display("Converged value"); x
 fprintf('iterations: %d\n', k);                     
-y = 0.25.*x.^4 - 2.*x.^2 + x;
+y = 0.25.*x.^4 - 2.*x.^2 + x
 plot(x,y, "r*", "MarkerSize",24);
 
 % Run 2
@@ -76,4 +76,11 @@ xlabel('x'); ylabel('y'); title("D: Newton's method minimum");
 
 % Newton method on the other hand can fail if the hessian isn't a constant
 % then it means it's an indefinite saddle point and may not converge.
+
+% Re-written:
+% d) From x = 0.5, f''(0.5) = 3(0.5)^2 - 4 < 0, so Newton converges to the local
+% MAXIMUM at x = 0.254 (Newton only solves f'(x) = 0; check f'' > 0 at the answer).
+% GD only moves downhill, so it stops in the minimum on its side of the hump:
+% from x = 1 the local minimum x = 1.861 (y = -2.067), from x = -1 the global
+% minimum x = -2.115 (y = -6.059).
 
